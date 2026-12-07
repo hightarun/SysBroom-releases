@@ -1,6 +1,6 @@
 # SysBroom
 
-A small, free junk cleaner for Windows 11. It clears caches and temporary files, tells you honestly what it deleted, and collects nothing about you.
+A small, free junk cleaner for Windows 11. It clears caches and temporary files, tells you honestly what it deleted, and collects nothing about you. It also shows where your disk space went, and what's inside your PC.
 
 ## Download
 
@@ -30,6 +30,22 @@ You see the size of each item before anything is deleted, and you choose what to
 
 **Never touched:** your documents, Desktop, Downloads, pictures, music and videos, and any browser or app cookies, passwords, history, sign-ins, messages, sessions or saved form data. If an app is open, SysBroom cleans what it safely can and tells you what it skipped. It never closes your programs.
 
+## Storage Analyzer
+
+See where your disk space went. Scan a whole disk, or just one folder (quicker); a bar fills in with the biggest folders while it scans. Then:
+
+- **Browse** one folder at a time, biggest first. Click a folder to open it.
+- **Large files:** the 100 biggest, grouped by type (videos, photos, music, documents, archives and installers, other).
+- **Duplicates:** exact copies of your own files, compared byte for byte, for the file types you tick or all files.
+- **Old Windows** leftovers from an upgrade, with a button to Windows' own Storage settings, which removes them safely.
+- **App leftovers:** folders that look like they belong to apps you've uninstalled. Strict: when in doubt, it isn't listed.
+
+It only looks. It never deletes, moves or changes anything: every row has **Open location** (or double-click a file) to show it in File Explorer, and what you do with it is up to you. Anything inside Windows or an app's own folders carries a warning. **Scan again** refreshes the results after you've deleted files.
+
+## System
+
+What's in your PC, including things Windows' own screens don't show: each memory stick's size, speed and part number, and free slots; connected monitors with model and year made; each drive's model, connection (NVMe, SATA, USB) and SSD or HDD; the processor's cores, threads and caches; Windows edition and when it was first installed; UEFI, Secure Boot, virtualization and TPM; and on laptops, battery wear. **Copy** puts it all on the clipboard as plain text, for a support request. Temperatures and fan speeds aren't shown: Windows only gives those to admin or driver code.
+
 ## What it doesn't do
 
 **Runs on your PC · No account · Nothing in the background · Closing it quits it.**
@@ -44,7 +60,7 @@ You see the size of each item before anything is deleted, and you choose what to
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/hightarun/SysBroom-releases/issues) with your Windows version, the SysBroom version (shown in the window) and what happened.
+Open an [issue](https://github.com/hightarun/SysBroom-releases/issues) with your Windows version, the SysBroom version (shown on the About page) and what happened.
 
 ## Licence
 
