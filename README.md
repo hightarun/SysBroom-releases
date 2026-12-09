@@ -1,16 +1,18 @@
 # SysBroom
 
-A small, free junk cleaner for Windows 11. It clears caches and temporary files, tells you honestly what it deleted, and collects nothing about you. It also shows where your disk space went, and what's inside your PC.
+A small, free junk cleaner for Windows 10 and 11. It clears caches and temporary files, tells you honestly what it deleted, and collects nothing about you. It also shows where your disk space went, and what's inside your PC.
 
 ## Download
 
-Go to **[Releases → Latest](https://github.com/hightarun/SysBroom-releases/releases/latest)** and download `SysBroom-setup.exe`.
+**[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9N5N2WC3KJQ6)** (recommended): no security warning, and the Store keeps it up to date.
 
-- **Windows 11** (build 22000 or later), 64-bit.
+Or go to **[Releases → Latest](https://github.com/hightarun/SysBroom-releases/releases/latest)** and download the installer, `SysBroom-setup.exe`.
+
+- **Windows 10** (version 2004 or later) or **Windows 11**, 64-bit.
 - About 53 MB to download. Everything SysBroom needs is included, so there's nothing else to install first.
 - **Installs for your user account only.** No administrator rights, no UAC prompt.
 
-**"Windows protected your PC"?** The installer isn't code-signed yet, so Microsoft SmartScreen may warn you the first time. Click **More info → Run anyway**. Only download SysBroom from this page.
+**"Windows protected your PC"?** The installer isn't code-signed yet, so Microsoft SmartScreen may warn you the first time. Click **More info → Run anyway**. Only download SysBroom from this page or the Microsoft Store.
 
 ## What it cleans
 
@@ -52,11 +54,11 @@ What's in your PC, including things Windows' own screens don't show: each memory
 
 - **No background process.** No tray icon, service or scheduled task. It runs only while its window is open.
 - **No telemetry**, analytics, ads or accounts.
-- **One network call:** a check of this page for a newer version, at most once a day, which you can turn off. It only tells you; it never downloads or installs anything by itself.
+- **One network call** (installer copy only): a check of this page for a newer version, at most once a day, which you can turn off. It only tells you; it never downloads or installs anything by itself. The Microsoft Store copy makes no network requests: the Store updates it.
 
 ## Uninstall
 
-**Settings → Apps → Installed apps → SysBroom → Uninstall.** It removes the program and its one settings file, and leaves nothing behind.
+**Settings → Apps → Installed apps → SysBroom → Uninstall** (Windows 10: **Settings → Apps → Apps & features**). It removes the program and its one settings file, and leaves nothing behind.
 
 ## Reporting a problem
 
